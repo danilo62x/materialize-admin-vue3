@@ -6,8 +6,6 @@
 
 Materialize Admin / Vue 3 is the Vue 3 implementation of the Materialize admin layout: 5 sibling templates share the same 25 screens and the same visual identity, one per stack. This one is built with Vue 3.5 with `<script setup>`, styled with Materialize 2.2 (@materializecss/materialize). Authentication and data are mocked, so the whole application runs without a backend. It ships with a light and a dark theme, three languages and an installable PWA setup.
 
-Live preview: https://template.dev.br/preview/materialize-admin-vue3/
-
 ## Pages included
 
 25 route views in `src/views/`:
@@ -110,11 +108,7 @@ This repository is one of 5 implementations of the same Materialize admin layout
 - Laravel 11 + Blade: https://github.com/danilo62x/materialize-admin-laravel
 - Static HTML: https://github.com/danilo62x/materialize-admin-html
 
-The full catalog of free and paid templates is at https://template.dev.br
-
-## Support this project
-
-This template is free and MIT licensed. If it saves you time, you can support the work with a donation at https://template.dev.br/doar?template=materialize-admin-vue3
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 
